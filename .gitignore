@@ -1,0 +1,4 @@
+*.pcap
+*.pcapng
+decoded.txt
+__pycache__/
